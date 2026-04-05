@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Simple Chat 💬</h2>
+
+<input id="msg" placeholder="Type message">
+<button onclick="sendMsg()">Send</button>
+
+<ul id="chat"></ul>
+
+<script>
+function sendMsg() {
+    var msg = document.getElementById("msg").value;
+
+    var li = document.createElement("li");
+    li.innerText = msg;
+
+    document.getElementById("chat").appendChild(li);
+}
+</script>
+
+</body>
+</html>
